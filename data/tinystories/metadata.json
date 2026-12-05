@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "source_name": "roneneldan/TinyStories",
+  "source_sha256": "aff8c174c2ac60812c95bcc313cec0997e31f1107022782b9e0d0327eeeb0b51",
+  "corpus": "tinystories",
+  "source_url": "https://huggingface.co/datasets/roneneldan/TinyStories",
+  "split_policy": "doc_hash_90_5_5_seed2026_dedup_maxchars8000_v1",
+  "selection": {
+    "seed": 2026,
+    "stream_shuffle_buffer": 1000,
+    "revision": null,
+    "max_chars_per_doc": 8000,
+    "min_chars": 80,
+    "examined_documents": 10046,
+    "skipped_short": 0,
+    "skipped_duplicate": 0,
+    "target_bytes": {
+      "train": 8388608,
+      "val": 262144,
+      "test": 262144
+    },
+    "document_counts": {
+      "train": 8982,
+      "test": 299,
+      "val": 286
+    },
+    "warning": "This is a bounded streaming subset, not a globally uniform random corpus sample."
+  },
+  "tokenizer": {
+    "name": "byte",
+    "encoding": "utf-8-bytes",
+    "vocab_size": 256,
+    "implementation_version": "1",
+    "unit": "byte"
+  },
+  "splits": {
+    "train": {
+      "file": "train.pt",
+      "n_bytes": 8054011,
+      "n_tokens": 8054011,
+      "raw_sha256": "0861d5657d3309d6531f9de6d24241146fea303bb3e6e873c3e1ab6017a48960",
+      "token_sha256": "c835b2f40bd74e868ff4817a2aed3407236f31caf7589df1c48234a874717b28",
+      "file_sha256": "a690ed7aa8c43af93acc9114e6640a54f40aca4e7c615bf6c41a4fac5a86c57a"
+    },
+    "val": {
+      "file": "val.pt",
+      "n_bytes": 262104,
+      "n_tokens": 262104,
+      "raw_sha256": "fb45ca18b3a50c7747f7f7e7d895e4087eab5e1f61ad4df7504f4cf907873222",
+      "token_sha256": "ffc8a7f6f6f6f80be1c28f5f08f2470da39cff8fd31f005de31beafa44ea0f88",
+      "file_sha256": "6670a0918e4b4d4272c4a68824499ee375fd77c429ff3de5ac1713a666760cdf"
+    },
+    "test": {
+      "file": "test.pt",
+      "n_bytes": 262016,
+      "n_tokens": 262016,
+      "raw_sha256": "de14f2610ab1086296107fb83f268f633825c7cf891311039ea2bb173eb28db5",
+      "token_sha256": "52f17fe5dd802e68d01802132ec5d6f5f3b97197aba8ac8ff82cc02eb9dfa57d",
+      "file_sha256": "b563a29540f40a554f76d6aa8b81a8489ac5ed0ad4a7d5de5487b5e794811fc8"
+    }
+  },
+  "dataset_fingerprint": "9a9a85a4f75bfa47c70447c3ef8e38b04969d4414482e7ec7fa6d2802f04622c"
+}
