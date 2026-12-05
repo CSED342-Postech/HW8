@@ -134,4 +134,4 @@ Your public GitHub repository should contain your completed code, the result tab
 
 Submit **both your GitHub URL and final report PDF to PLMS** by December 26, 2026, 23:59 KST. The PDF must match the report in GitHub. Submissions up to 24 hours late receive a 50% penalty; submissions after December 27, 2026, 23:59 KST are not accepted.
 
-For questions, use the PLMS discussion section. Do not commit credentials or duplicate datasets.
+Do not commit credentials or duplicate datasets.
