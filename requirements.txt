@@ -1,0 +1,5 @@
+# General environment: Python 3.12 recommended.
+# Install a hardware-compatible PyTorch build first if needed.
+# CSE cluster users: use requirements-cluster.txt instead.
+torch>=2.6,<3
+matplotlib>=3.7,<4
