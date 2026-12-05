@@ -2,8 +2,10 @@
 
 **POSTECH | CSED342 Artificial Intelligence | Fall 2026**  
 **Instructor:** Prof. Hwanjo Yu  
+**Contact:** Seokho Youn ([kai0920@postech.ac.kr](mailto:kai0920@postech.ac.kr))  
 **Assignment:** [HW8.pdf](HW8.pdf)  
-**Deadline:** December 27, 2026, 23:59 KST  
+**Important:** Please note that the assignment deadline is December 26, 2026.  
+**Deadline:** December 26, 2026, 23:59 KST  
 **Submission:** Your public GitHub repository URL **and** final report PDF on PLMS.
 
 Implement a small GPT language model based on a decoder-only Transformer. Problems 1 and 2 are worth 100 points in total. Problem 3 is optional and offers up to 20 additional points.
@@ -130,6 +132,6 @@ Suggested sections: Problem 1 answers, Problem 2 implementation and test results
 
 Your public GitHub repository should contain your completed code, the result table and reproduction commands in this README, `report/final_report.pdf`, and your best checkpoint or an accessible download link. Include optional code/configurations only if used. Keep the repository public throughout grading.
 
-Submit **both your GitHub URL and final report PDF to PLMS** by December 27, 2026, 23:59 KST. The PDF must match the report in GitHub. Submissions up to 24 hours late receive a 50% penalty; submissions after December 28, 2026, 23:59 KST are not accepted.
+Submit **both your GitHub URL and final report PDF to PLMS** by December 26, 2026, 23:59 KST. The PDF must match the report in GitHub. Submissions up to 24 hours late receive a 50% penalty; submissions after December 27, 2026, 23:59 KST are not accepted.
 
 For questions, use the PLMS discussion section. Do not commit credentials or duplicate datasets.
