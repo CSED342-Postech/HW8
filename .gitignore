@@ -1,0 +1,11 @@
+# Generated data and experimental runs
+/data/
+/runs/
+/logs/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.env
+.ipynb_checkpoints/
+# Keep experiment_results/ and report/ tracked.
