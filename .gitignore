@@ -10,9 +10,6 @@ hw8_*.err
 *.tmp
 
 # Instructor-only preparation files; remove before distributing the starter.
-/prepare_data.py
-/INSTRUCTOR_SETUP.md
-/HW8.tex
 /data/tinystories/
 /data/.prepare-*/
 *.zip
