@@ -3,7 +3,7 @@
 **POSTECH | CSED342 Artificial Intelligence | Fall 2026**  
 **Instructor:** Prof. Hwanjo Yu  
 **Contact:** Seokho Youn ([kai0920@postech.ac.kr](mailto:kai0920@postech.ac.kr))  
-**Assignment:** [HW8.pdf](HW8.pdf)  
+**Assignment:** [assign8.pdf](assign8.pdf)  
 **Important:** Please note that the assignment deadline is December 26, 2026.  
 **Deadline:** December 26, 2026, 23:59 KST  
 **Submission:** Your public GitHub repository URL **and** final report PDF on PLMS.
